@@ -20,6 +20,8 @@ Every device is then given every picture up front. That is what makes the transi
 
 Nothing goes through the internet. The pictures travel directly between the devices in the room.
 
+You can try a show before gathering anything: the preview runs it across as many devices as you care to imagine, from 6.1-inch phones to 13-inch iPads, using those models' real measurements. And any app that can share a GIF or a photo can send one straight in as a new show.
+
 ## Support
 
 Polyptych is free, with no ads and no tracking. Questions, problems and suggestions are welcome at [info@nowhereman.eu](mailto:info@nowhereman.eu) — see [Support](Support) for a quick start and the common questions.
