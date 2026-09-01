@@ -14,7 +14,7 @@ We do not collect, store or transmit any personal information. Polyptych has no 
 
 The pictures you choose are prepared and stored on your device, inside the app's own storage. They are not uploaded anywhere.
 
-They are, however, **sent to the other iPhones and iPads you connect to** — that is how one picture can be shown across several screens at once. Those transfers happen directly between the devices over Apple's local networking (Wi-Fi and Bluetooth), never through the internet or through us. Every device in a mosaic receives every picture in the show.
+They are, however, **sent to the other iPhones and iPads you connect to** — that is how one picture can be shown across several screens at once. Those transfers happen directly between the devices over Apple's local networking (Wi-Fi and Bluetooth), never through the internet or through us. Every device in a show receives every picture in it.
 
 **Only connect devices you trust.** Anyone holding the six-character code, or able to scan the QR code on the hosting device's screen, can join and will receive the pictures being shown.
 
@@ -26,7 +26,7 @@ A show you save is written to a folder in the app's own Documents directory: a r
 
 ## The Camera
 
-Camera access is used only to scan the QR code that joins a mosaic. Frames are analysed on your device to look for a code and are not recorded, stored or transmitted.
+Camera access is used only to scan the QR code that joins a show. Frames are analysed on your device to look for a code and are not recorded, stored or transmitted.
 
 ## Local Network and Bluetooth
 

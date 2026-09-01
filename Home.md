@@ -4,7 +4,7 @@ Polyptych shows one picture across several iPhones and iPads laid side by side, 
 
 A *polyptych* is a painting made across several separate panels. That is the idea.
 
-Available for iPhone and iPad.
+Available for iPhone and iPad, in English, Spanish, Catalan, French, German, Portuguese and Italian.
 
 ## Pages
 

@@ -14,13 +14,13 @@ We may change or discontinue the app, or these conditions, at any time. A change
 
 The pictures stay yours. We claim no rights over anything you show with Polyptych and we never receive a copy.
 
-You are responsible for what you show. Only use pictures you have the right to use, and remember that a mosaic is meant to be looked at — the pictures you choose will be visible to everyone around the devices, and a copy of each one is sent to every device that joins.
+You are responsible for what you show. Only use pictures you have the right to use, and remember that a show is meant to be looked at — the pictures you choose will be visible to everyone around the devices, and a copy of each one is sent to every device that joins.
 
 ## Connecting Devices
 
 Polyptych sends pictures directly to nearby devices over Wi-Fi and Bluetooth. **Anyone who can see the QR code on the hosting screen, or who is given the six-character code, can join and will receive the pictures in the show.**
 
-The code exists to keep two mosaics in the same room apart and to stop a passer-by joining by accident. It is not a security measure and is not meant to protect confidential material. Do not use Polyptych to show anything you would mind the people around you, or the owners of the other devices, keeping.
+The code exists to keep two shows in the same room apart and to stop a passer-by joining by accident. It is not a security measure and is not meant to protect confidential material. Do not use Polyptych to show anything you would mind the people around you, or the owners of the other devices, keeping.
 
 You are responsible for the devices you connect and for having permission to use them.
 
