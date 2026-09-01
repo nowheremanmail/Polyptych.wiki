@@ -8,6 +8,7 @@ Available for iPhone and iPad.
 
 ## Pages
 
+- [Support](Support) — quick start, FAQ and how to reach us
 - [Privacy Policy](Privacy-Policy) — what we collect (nothing), and where your pictures do go
 - [Conditions of Use](Conditions) — the terms, in plain language
 
@@ -21,4 +22,4 @@ Nothing goes through the internet. The pictures travel directly between the devi
 
 ## Support
 
-Polyptych is free, with no ads and no tracking. Questions, problems and suggestions are welcome at [info@nowhereman.eu](mailto:info@nowhereman.eu).
+Polyptych is free, with no ads and no tracking. Questions, problems and suggestions are welcome at [info@nowhereman.eu](mailto:info@nowhereman.eu) — see [Support](Support) for a quick start and the common questions.
