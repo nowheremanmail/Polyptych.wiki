@@ -47,6 +47,19 @@ No, and by default it is not — the device you set up on stays a control panel.
 **How many pictures can I add?**
 As many as memory allows, up to 48. The limit is that *every* device keeps *every* picture decoded, so it is a handful of photographs or a good many GIF frames. The Pictures section shows how much of the budget is used.
 
+**Can I show a video instead of pictures?**
+Yes. In the show editor, tap *Use a video instead* and pick one. A show is either pictures or one video, not a mix: a video has no running order to arrange and no transitions between turns, because there are no turns.
+
+Two things to expect. **Every device is given the whole file**, so there is a wait before anything can start — the editor tells you how big it is, and *Start the show* stays greyed out until every screen has it. A 40MB clip across five devices means moving 200MB over Wi-Fi first. And the **sound is muted on every device**: five phones playing the same soundtrack a few milliseconds apart is a mess, so play the audio from something else if you want it.
+
+Videos are limited to 80MB. Past that the wait stops being a wait.
+
+**Why is the video muted?**
+Because the alternative is worse. The screens are synchronised to a few hundredths of a second, which is close enough that nobody sees a seam — but it is not close enough for five separate speakers playing the same track.
+
+**The video looks out of step on one screen.**
+Each device plays the file itself and keeps itself honest against the shared clock: small differences are corrected by playing imperceptibly fast or slow, and a large one by jumping to the right moment. If one screen stays out, it has probably lost the clock — the devices need to be awake and in range of each other. Pause and start again to re-anchor everything.
+
 **Can I use an animated GIF?**
 Yes. It becomes a sequence of frames and plays as a flip-book at roughly the GIF's own pace. A long GIF is sampled evenly across its whole length rather than cut short, so the result is an impression of the animation rather than the animation itself.
 
@@ -72,6 +85,13 @@ Yes. The show sets a default hold and transition time, and any turn in the runni
 
 **What does the "device by device" transition do?**
 It changes one device at a time, in a random order, until the whole picture has turned over — each screen a pixel of a very slow image. Every other transition changes all the screens at once.
+
+**Can an Android phone lend a screen?**
+It is being built, and it is not released yet — there is nothing to install from Google Play today. When it arrives it will **join** a show, not host one: hosting means measuring every screen in the room, working out the arrangement and being the clock everyone trusts, and that stays on the device holding the pictures.
+
+One difference is worth knowing in advance. On an iPhone or iPad the app already knows the exact physical size of the screen *and* of the device around it, which is how the picture continues behind the bezels. Android exposes neither reliably, so the Android app asks: you give it the screen size corner to corner, as printed on the box, and an estimate of the border between the picture and the edge of the device. That border is what decides how well the seams line up, so it is worth measuring rather than guessing if you care.
+
+An Android screen will show pictures. It will not show video in the first version.
 
 **What language is the app in?**
 Polyptych follows your device's language. It speaks English, Spanish, Catalan, French, German, Portuguese and Italian; anything else falls back to English. Change it in **Settings → Polyptych → Language**.

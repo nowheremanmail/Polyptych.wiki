@@ -20,7 +20,11 @@ Every device is then given every picture up front. That is what makes the transi
 
 Nothing goes through the internet. The pictures travel directly between the devices in the room.
 
+A show can be one video rather than a sequence of pictures. The same trick makes it work: every device is given the whole file up front and then told a single moment to play from, so the screens stay together without anything more crossing the network. The wait to hand the file out is the price, and the sound is muted — five phones playing one soundtrack milliseconds apart is a mess.
+
 You can try a show before gathering anything: the preview runs it across as many devices as you care to imagine, from 6.1-inch phones to 13-inch iPads, using those models' real measurements. And any app that can share a GIF or a photo can send one straight in as a new show.
+
+An Android app that can join a show is in progress. It is not released yet, and it will lend a screen rather than host — see [Support](Support) for what it will and will not do.
 
 ## Support
 

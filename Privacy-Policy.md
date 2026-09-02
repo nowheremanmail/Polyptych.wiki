@@ -1,6 +1,6 @@
 # Privacy Policy for Polyptych
 
-**Effective date: September 1, 2026**
+**Effective date: September 2, 2026**
 
 This privacy statement describes how David Galindo ("we") handles your information when you use the Polyptych app on iPhone and iPad.
 
@@ -10,15 +10,17 @@ The short version: **nothing reaches us, and nothing reaches the internet. Your 
 
 We do not collect, store or transmit any personal information. Polyptych has no user accounts, no analytics, no advertising and no tracking of any kind. It needs no internet connection to work, and makes no requests to any server of ours.
 
-## Your Pictures
+## Your Pictures and Videos
 
-The pictures you choose are prepared and stored on your device, inside the app's own storage. They are not uploaded anywhere.
+The pictures you choose are prepared and stored on your device, inside the app's own storage. A video you choose is copied into the app's own storage too. Neither is uploaded anywhere.
 
-They are, however, **sent to the other iPhones and iPads you connect to** — that is how one picture can be shown across several screens at once. Those transfers happen directly between the devices over Apple's local networking (Wi-Fi and Bluetooth), never through the internet or through us. Every device in a show receives every picture in it.
+They are, however, **sent to the other devices you connect to** — that is how one picture can be shown across several screens at once. Those transfers happen directly between the devices on the local network, never through the internet or through us. Every device in a show receives **every picture in it, or the whole video file**; that is what lets the screens change together without waiting for the network.
 
-**Only connect devices you trust.** Anyone holding the six-character code, or able to scan the QR code on the hosting device's screen, can join and will receive the pictures being shown.
+A received video is kept in the app's cache on each device, and is removed when the show is replaced or the app is deleted.
 
-Photo library access is used only when you pick pictures to show. Polyptych never writes to your photo library.
+**Only connect devices you trust.** Anyone holding the six-character code, or able to scan the QR code on the hosting device's screen, can join and will receive whatever is being shown.
+
+Photo library access is used only when you pick pictures or a video to show. Polyptych never writes to your photo library.
 
 ## Saved Shows
 
@@ -27,6 +29,12 @@ A show you save is written to a folder in the app's own Documents directory: a r
 ## The Camera
 
 Camera access is used only to scan the QR code that joins a show. Frames are analysed on your device to look for a code and are not recorded, stored or transmitted.
+
+## Devices That Are Not Apple Devices
+
+Apple devices talk to each other over Apple's own local networking, which encrypts what passes between them. To let a device that cannot speak it — an Android phone, for instance — join a show, the hosting device also accepts a plain connection on the local network. **That plain connection is not encrypted.** Anyone able to watch traffic on the same network could read what crosses it.
+
+This does not change what is sent or to whom, and nothing goes to the internet either way. It does mean the local network you are on is part of who you are trusting. The six-character code keeps two shows in the same room apart and stops a passer-by joining by accident; it is not a security measure, and it never was.
 
 ## Local Network and Bluetooth
 
