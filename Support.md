@@ -7,9 +7,11 @@ Need a hand, found a bug, or have an idea? Get in touch:
 
 When reporting a problem, please include your app version (tap **ⓘ** on the home screen), which devices were involved, and what you were doing when it happened.
 
+If the problem is that a show looks wrong across the screens, the most useful thing you can send is **a photograph of the devices running the *Test pattern* show** — one shot with all the screens in it. That card is drawn to be measured, so the photograph usually answers the question on its own. See *What is the Test pattern show?* below.
+
 ## Quick Start
 
-1. **Build the show.** Open **Shows** → *New show*, add pictures, and set the order, the transitions and how long each picture is held. Tap the eye to **watch the whole thing across as many devices as you like** — no other devices needed, see below.
+1. **Build the show.** Open **Shows** → *New show*, add pictures, and set the order, the transitions and how long each picture is held. Tap the eye to **watch the whole thing across as many devices as you like** — no other devices needed, see below. Or skip this for now: Polyptych arrives with a *Test pattern* show already on it, ready to start.
 2. **Start a show.** On the device that will run it, tap *Start a show*. It shows a QR code and a six-character code.
 3. **Join from the others.** On each other device, tap *Join a show* and point its camera at the code — or type the six characters.
 4. **Lay them out.** Every device shows its own number, whether to hold it upright or turned, and the numbers of the devices either side. The hosting device shows the whole plan.
@@ -30,7 +32,19 @@ Type the six characters shown beside the QR code instead. They are chosen from a
 The layout may turn a device a quarter-turn when that fits the picture better. Your own screen says which: *Portrait* or *Landscape*.
 
 **Why do the seams not line up perfectly?**
-The arrangement is worked out in millimetres, from a table of known device models. A device Polyptych does not recognise falls back to an estimated bezel, so its seams may be slightly out.
+The arrangement is worked out in millimetres, from a table of known device models. A device Polyptych does not recognise falls back to an estimated bezel, so its seams may be slightly out. The *Test pattern* show is the quickest way to see how far out, and which device is the odd one.
+
+**What is the *Test pattern* show?**
+It is the show Polyptych comes with, so there is something to start before you have added any pictures of your own — and it is the fastest way to find out why an arrangement looks wrong. Start it, then photograph all the screens together with another phone and read the picture back:
+
+- **The letters.** The first card is a grid of lettered cells, A1 in the top-left through L8 in the bottom-right. Each screen holds its own stretch of the alphabet, in order, left to right and top to bottom. Letters out of sequence mean the devices are not standing where the app thinks they are — swap them, or start again with the plan on the hosting device.
+- **The lines and the circles.** Two straight lines cross the picture corner to corner, and three circles sit in the middle. A line should cross the gap between two devices without a step, and a circle should stay a circle. A visible jog at a seam means a screen's measurements are slightly out; a circle that photographs as an egg means a scale is wrong rather than a position.
+- **The corners and the arrow.** Each corner of the picture carries a different shape — circle, square, triangle, diamond — and the middle carries an arrow pointing up. Upside-down text, or the wrong shape in a corner, is a device being held the wrong way round.
+- **The greys and the colour bars.** The second and third cards are not about the arrangement at all. If one screen looks warmer, dimmer or bluer than the one beside it, that is the hardware: screens differ, and it is worth knowing that before hunting for a bug.
+
+The three cards loop, and the grid stays up for fifteen seconds at a time — that is the moment to take the photograph. The middle of every card carries its number, so a photograph of only part of the wall still says which card it came from.
+
+Delete it like any other show if you would rather not keep it. It stays deleted — **Shows** then offers *Add the test pattern* if you want it back.
 
 **The picture looks soft.**
 Every device holds every picture, so pictures are handed out at a capped size. An arrangement physically wider than that resolution has to upscale. Fewer, larger screens look sharper than many small ones.

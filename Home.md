@@ -24,6 +24,8 @@ A show can be one video rather than a sequence of pictures. The same trick makes
 
 You can try a show before gathering anything: the preview runs it across as many devices as you care to imagine, from 6.1-inch phones to 13-inch iPads, using those models' real measurements. And any app that can share a GIF or a photo can send one straight in as a new show.
 
+Polyptych also arrives with one show already on it: a set of test cards — a lettered grid, straight lines and circles that cross the seams, then greys and colour bars. It is there so there is something to start straight away, and so that when an arrangement comes out looking wrong, a single photograph of the screens says what is wrong with it.
+
 An Android app that can join a show is in progress. It is not released yet, and it will lend a screen rather than host — see [Support](Support) for what it will and will not do.
 
 ## Support
