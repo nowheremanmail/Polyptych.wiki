@@ -12,8 +12,8 @@ If the problem is that a show looks wrong across the screens, the most useful th
 ## Quick Start
 
 1. **Build the show.** Open **Shows** → *New show*, add pictures, and set the order, the transitions and how long each picture is held. Tap the eye to **watch the whole thing across as many devices as you like** — no other devices needed, see below. Or skip this for now: Polyptych arrives with a *Test pattern* show already on it, ready to start.
-2. **Start a show.** On the device that will run it, tap *Start a show*. It shows a QR code and a six-character code.
-3. **Join from the others.** On each other device, tap *Join a show* and point its camera at the code — or type the six characters.
+2. **Open a room.** On the device that will run it, tap *Start a room*. It shows a QR code and a six-character code. A *room* is the gathering of devices; a *show* is what plays in it.
+3. **Join from the others.** On each other device, tap *Join a room* and point its camera at the code — or type the six characters.
 4. **Lay them out.** Every device shows its own number, whether to hold it upright or turned, and the numbers of the devices either side. The hosting device shows the whole plan.
 5. **Push them together and start.** Edges touching, then tap *Start the show*.
 
@@ -54,6 +54,11 @@ It waits until every device has every picture — the Pictures section says how 
 
 **Where do I edit a show I already saved?**
 **Shows** holds all of them: the one you are building at the top, *New show*, and the saved list underneath. Tapping any of them opens it for editing.
+
+**Can I change the show without everyone joining again?**
+Yes, and nobody has to rescan anything. On the device running the room, the **The show** card lists every show saved on it — tap another one and it takes over. The connections stay up and each device keeps its number.
+
+Two things happen when you do. The pictures of the new show are handed out over the links that are already open, so *Start the show* goes grey again until every device has every picture. And the arrangement is worked out afresh: a show whose pictures are a different shape may want the devices laid out differently, so check each screen before starting — they will have updated themselves.
 
 **Does the device running the show have to be one of the screens?**
 No, and by default it is not — the device you set up on stays a control panel. Turn on *Use this screen too* in **Devices** on the setup screen if you want it to be one of the panels.

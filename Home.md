@@ -14,7 +14,7 @@ Available for iPhone and iPad, in English, Spanish, Catalan, French, German, Por
 
 ## How it works
 
-One device hosts and shows a QR code; the others scan it to join. The host measures every screen in millimetres, works out how to arrange them, and tells each device where to stand — its own number, which way to hold it, and the numbers either side.
+One device opens a **room** and shows a QR code; the others scan it to join. A room is the gathering of devices; a **show** — the pictures, their order and their timings — is what plays in it, and the show can be swapped without anyone joining again. The host measures every screen in millimetres, works out how to arrange them, and tells each device where to stand — its own number, which way to hold it, and the numbers either side.
 
 Every device is then given every picture up front. That is what makes the transitions instant: once the pictures are there, changing what is on screen costs a few hundred bytes instead of a megabyte. Each device is sent only a position, a size and a rotation, timed on a clock the devices have agreed between them, so all the screens move together.
 
@@ -26,7 +26,7 @@ You can try a show before gathering anything: the preview runs it across as many
 
 Polyptych also arrives with one show already on it: a set of test cards — a lettered grid, straight lines and circles that cross the seams, then greys and colour bars. It is there so there is something to start straight away, and so that when an arrangement comes out looking wrong, a single photograph of the screens says what is wrong with it.
 
-An Android app that can join a show is in progress. It is not released yet, and it will lend a screen rather than host — see [Support](Support) for what it will and will not do.
+An Android app that can join a room is in progress. It is not released yet, and it will lend a screen rather than host — see [Support](Support) for what it will and will not do.
 
 ## Support
 
