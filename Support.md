@@ -31,6 +31,12 @@ Type the six characters shown beside the QR code instead. They are chosen from a
 **Why is my device turned sideways?**
 The layout may turn a device a quarter-turn when that fits the picture better. Your own screen says which: *Portrait* or *Landscape*.
 
+**One iPad says “Polyptych needs the whole screen”.**
+It is in a window — Split View, Slide Over, or one of the resizable windows iPadOS now puts apps in — rather than filling the screen. Polyptych measures each device's piece of the picture from that device's physical screen, so in a window the piece is the right piece but the wrong size and in the wrong place, and it cannot line up with anything. Make it full screen and it joins back in on its own, without rejoining the room.
+
+**One screen shows the picture sideways.**
+That device is being held the wrong way round. The layout decides, per device, whether it should stand upright or lie on its side, and the picture is fixed to the device rather than to the interface — so a device turned the wrong way shows its piece turned the wrong way. Its own screen says *Portrait* or *Landscape*, and the hosting device lists all of them under *Lay them out like this*.
+
 **Why do the seams not line up perfectly?**
 The arrangement is worked out in millimetres, from a table of known device models. A device Polyptych does not recognise falls back to an estimated bezel, so its seams may be slightly out. The *Test pattern* show is the quickest way to see how far out, and which device is the odd one.
 
