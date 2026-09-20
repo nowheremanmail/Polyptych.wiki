@@ -3,7 +3,7 @@
 Need a hand, found a bug, or have an idea? Get in touch:
 
 - **Email:** [info@nowhereman.eu](mailto:info@nowhereman.eu)
-- **Issues:** [github.com/n0wh3r3-man/Polyptych/issues](https://github.com/n0wh3r3-man/Polyptych/issues)
+- **Issues:** [github.com/nowheremanmail/Polyptych/issues](https://github.com/nowheremanmail/Polyptych/issues)
 
 When reporting a problem, please include your app version (tap **ⓘ** on the home screen), which devices were involved, and what you were doing when it happened.
 
