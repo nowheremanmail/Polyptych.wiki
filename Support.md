@@ -19,6 +19,9 @@ If the problem is that a show looks wrong across the screens, the most useful th
 
 ## Frequently Asked Questions
 
+**How do I get it onto the other devices?**
+Each device needs Polyptych installed. In the app, tap **Get it on another device** on the home screen: it shows a code the other phone can scan, which leads to the [Download](Download) page. After that, joining is a scan of the *room* code the hosting device shows — a different code, and it only works on a device that already has the app.
+
 **Do I need an internet connection?**
 No. The pictures travel directly between the devices over Wi-Fi and Bluetooth. Nothing goes through the internet — see the [Privacy Policy](Privacy-Policy).
 

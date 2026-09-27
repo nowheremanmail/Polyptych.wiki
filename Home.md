@@ -6,8 +6,17 @@ A *polyptych* is a painting made across several separate panels. That is the ide
 
 Available for iPhone and iPad, in English, Spanish, Catalan, French, German, Portuguese and Italian.
 
+## Get it
+
+[**Polyptych on the App Store**](https://apps.apple.com/app/id6807398434) — or see [Download](Download), which has the code to scan and says where Android has got to.
+
+<img src="app-store-qr.png" alt="QR code linking to Polyptych on the App Store" width="180">
+
+One device is enough to try it — the app comes with a test show you can start on its own — but it is worth having on every device you want to lend a screen. Inside the app, *Get it on another device* shows this same code for the person beside you.
+
 ## Pages
 
+- [Download](Download) — codes for the App Store, and where Android has got to
 - [Support](Support) — quick start, FAQ and how to reach us
 - [Privacy Policy](Privacy-Policy) — what we collect (nothing), and where your pictures do go
 - [Conditions of Use](Conditions) — the terms, in plain language
