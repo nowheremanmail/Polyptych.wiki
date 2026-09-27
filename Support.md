@@ -37,10 +37,12 @@ The layout may turn a device a quarter-turn when that fits the picture better. Y
 **One iPad says “Polyptych needs the whole screen”.**
 It is in a window — Split View, Slide Over, or one of the resizable windows iPadOS now puts apps in — rather than filling the screen. Polyptych measures each device's piece of the picture from that device's physical screen, so in a window the piece is the right piece but the wrong size and in the wrong place, and it cannot line up with anything. Make it full screen and it joins back in on its own, without rejoining the room.
 
-**One screen shows the picture sideways.**
-That device is being held the wrong way round. The layout decides, per device, whether it should stand upright or lie on its side, and the picture is fixed to the device rather than to the interface — so a device turned the wrong way shows its piece turned the wrong way.
+**One screen shows the picture sideways, or upside down.**
+That device is lying the wrong way round. Each screen behaves like a picture stuck to its glass: turn the device and everything on it turns too, the way a photograph would — the picture, the big number and the buttons together.
 
-Usually it will tell you: *Turn this one upright*, or *on its side*. It cannot always tell — a device lying flat on a table gives its sensors nothing to work with — so if the picture looks turned and nothing is asking you to turn it, check that device's own screen, which says *Portrait* or *Landscape*. The hosting device lists all of them under *Lay them out like this*.
+So the fix is always the same: **turn the device until its number reads the right way up.** The number and the picture are upright at the same moment, so once one reads correctly, so does the other. This also settles which of the two ways to lay a device on its side, which *Horizontal* on its own cannot.
+
+Usually the device will also ask: *Turn this one upright*, or *on its side*. It cannot always tell — one lying flat on a table gives its sensors nothing to work with — so if nothing is asking and the number reads sideways, trust the number.
 
 **Why do the seams not line up perfectly?**
 The arrangement is worked out in millimetres, from a table of known device models. A device Polyptych does not recognise falls back to an estimated bezel, so its seams may be slightly out. The *Test pattern* show is the quickest way to see how far out, and which device is the odd one.
